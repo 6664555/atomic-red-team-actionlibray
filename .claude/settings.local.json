@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(for tactic:*)",
+      "Bash(do)",
+      "Bash(echo \"=== $tactic ===\")",
+      "Read(//d/ZeroAPT_Build/ALBuilding/**)",
+      "Bash(done)",
+      "Bash(cd:*)"
+    ]
+  }
+}
